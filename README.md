@@ -5,8 +5,8 @@
 <h1 align="center">Laseron</h1>
 
 <p align="center">
-  <b>The laser engraving app Mac users were missing.</b><br>
-  Free · Native macOS · Wireless · Made for the AlgoLaser Pixi and 1024 engravers
+  <b>The free Mac app AlgoLaser Pixi owners were missing.</b><br>
+  Free · Native macOS · Wireless · Made for AlgoLaser engravers
 </p>
 
 <p align="center">
@@ -25,14 +25,16 @@
 
 ## Why Laseron?
 
-If you engrave on a Mac, you know the problem: the good laser software is made for Windows, and the rest is clumsy, limited or locked to a browser. **Laseron is a real, native Mac app** that talks to your engraver **over Wi‑Fi** — no cable, no Windows, no subscription.
+If you own an **AlgoLaser Pixi** and use a **Mac**, you've probably hit the same wall I did: there was **no free, proper Mac software** for it. The good options are made for Windows, cost money, or are clumsy and limited.
 
-It's built for the way people actually make things — business cards, gifts, tags, coasters, puzzles — and it adds a lot of features (and a lot of fun) to engraving.
+So I built one. **Laseron is a free, native Mac app for the Pixi** that connects to your engraver **over Wi‑Fi** — no cable, no Windows, no subscription. It's made for the things people actually engrave — business cards, gifts, tags, coasters, puzzles — and it adds a lot of features (and a lot of fun) to engraving with your Pixi.
 
-### Made for these engravers
+### Supported engravers (AlgoLaser only, for now)
 
 - **AlgoLaser Pixi** — 3 W, 5 W, 8 W, 10 W and 15 W
 - **1024** 1.5 W engraver
+
+Laseron is made for AlgoLaser engravers only at the moment. **If Laseron gets some support, I might add more laser engravers** in the future.
 
 ## What it does
 
