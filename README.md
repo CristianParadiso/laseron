@@ -42,6 +42,7 @@ Laseron is made for AlgoLaser engravers only at the moment. **If Laseron gets so
 - Shapes, text, pen, polygons, stars and templates for your blanks (cards, tags, round coasters)
 - **839 ready-made shapes** — Christmas, Halloween, animals, food, symbols, arrows, sport, travel and more — with search
 - **SVG Repo built in**: search hundreds of thousands of free vectors and drop them on the plate in one click (outlines only)
+- **Text on a shape**: text round circles, squares, polygons and stars, or along any line you draw — just drag the text onto the line
 - **DaFont built in**: browse, preview and install fonts without leaving the app
 - Add, subtract, intersect, exclude, combine, offset, edit points and parts, align and distribute
 - **Puzzle studio**: jigsaw puzzles in dozens of styles, engraved or cut, with card templates and single pieces
@@ -65,6 +66,9 @@ Laseron is made for AlgoLaser engravers only at the moment. **If Laseron gets so
   <img src="images/shapes.jpg" width="420" alt="Shapes library"> &nbsp;
   <img src="images/puzzle.jpg" width="300" alt="Puzzle studio">
 </p>
+<p align="center">
+  <img src="images/text-on-shape.jpg" width="720" alt="Text on a shape">
+</p>
 
 ## Install
 
@@ -73,7 +77,7 @@ Laseron is made for AlgoLaser engravers only at the moment. **If Laseron gets so
 3. The first time, **right-click Laseron › Open**, then **Open** again. Laseron isn't from the App Store, so macOS asks once.
 4. Turn on your engraver, click **Devices** in the top bar and connect over Wi‑Fi.
 
-The full manual (71 pages, every feature explained with pictures) is **[here](https://github.com/CristianParadiso/laseron/releases/latest/download/Laseron-Manual.pdf)** and inside the app.
+The full manual (75 pages, every feature explained with pictures) is **[here](https://github.com/CristianParadiso/laseron/releases/latest/download/Laseron-Manual.pdf)** and inside the app.
 
 ## About updates
 
